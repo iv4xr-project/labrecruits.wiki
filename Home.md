@@ -14,7 +14,7 @@
 
   <img src="uploads/images/LRleveldef.png" width="80%">
 
-More on defining a level: [here](tutorials/Defining-a-level)
+More on defining a level: [here](Defining-a-level)
 
 * You can play/explore a level manually. Control: use wasd for movement, and mouse to move around our camera (the angle of your view towards the game). Use the mouse's scroll wheel to bring the camera closer or move it away (zooming in/out). The default view is 3rd person. Use the 'r' key to toggle to the 1st person view. To interact with a button, use 'e'. You have to be close enough to interact.
 
