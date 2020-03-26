@@ -2,7 +2,7 @@
 
 Levels in the Lab Recruits environment are specified using comma-seperated *.csv* files. These can be generated from any spreadsheet program. In this folder you will find some example levels.
 
-![Example file in a spreadsheet with conditional formatting](./uploads/game/buttons_doors_1.csv)
+[Example file in a spreadsheet with conditional formatting](../uploads/game/buttons_doors_1.csv)
 
 ## Specification
 
