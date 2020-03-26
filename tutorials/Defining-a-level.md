@@ -1,8 +1,8 @@
 # __Defining a level__
 
-Levels in the Lab Recruits environment are specified using comma-seperated *.csv* files. These can be generated from any spreadsheet program. In this folder you will find some example levels. 
+Levels in the Lab Recruits environment are specified using comma-seperated *.csv* files. These can be generated from any spreadsheet program. In this folder you will find some example levels.
 
-![Example file in a spreadsheet with conditional formatting](https://git.science.uu.nl/muscleai/aigym-iv4xr/raw/Develop/Unity/AIGym/Assets/Resources/Levels/example.png "Example level in a spreadsheet with conditional formatting")
+![Example file in a spreadsheet with conditional formatting](./uploads/game/buttons_doors_1.csv)
 
 ## Specification
 
@@ -51,7 +51,7 @@ A grid cell can contain multiple objects, each with multiple optional parameters
 
 
 #### Fixed placeables
-| Placeable | Symbol | 
+| Placeable | Symbol |
 | :---   |    :---   |
 | Wall   | w         |
 | Floor  | f         |
@@ -69,7 +69,7 @@ A grid cell can contain multiple objects, each with multiple optional parameters
 | NPC waypoint | ng        |
 
 #### Decoration placeables
-| Placeable | Symbol                        | 
+| Placeable | Symbol                        |
 | :---                          |    :---   |
 | Bookcase                      | bc        |
 | Table                         | t         |
@@ -82,7 +82,7 @@ A grid cell can contain multiple objects, each with multiple optional parameters
 
 An object definition should be immediately followed by the following parameters:
 
-| Seperator |    Values    | Description  | 
+| Seperator |    Values    | Description  |
 | :---      |    :---      | :---         |
 |  ^        | Alphanumeric | ID, must be unique* |
 |  >        | {n,e,s,w}    | Rotation in four directions     |
@@ -101,5 +101,6 @@ w,f:a^agent0,w
 w,f:d>s^door0,w
 w,f:g^flag0,w
 w,w,w
-```
-[IMAGE TO BE ADDED]
+```  
+
+<img src="../uploads/images/LRleveldef.png">
