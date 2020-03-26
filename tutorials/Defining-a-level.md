@@ -103,4 +103,4 @@ w,f:g^flag0,w
 w,w,w
 ```  
 
-<img src="../uploads/images/LRleveldef.png">
+<img src="./uploads/images/LRleveldef.png">
