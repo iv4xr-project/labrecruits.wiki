@@ -10,6 +10,10 @@
 
 * You can create a level like the one shown in the screenshot above. Currently you can place buttons/switches and doors. Doors block access, and buttons can open (or close) them. They can be in many-to-many relation to build a pretty challenging level.
 
+Player character(s) have health (100 points). A level may contain hazards (currently only fire). A player character can choose to pass fire, but this will hurt it.
+
+Visiting a button for the first time is awarded some small point. Turning a button on for the first time is also awarded. A level may have goal flags, which can be seen as objectives for the player. "Touching" these objectives award a lots of points.
+
 * A level can be defined with a CSV file which can be loaded into the game. An example is shown below.
 
   <img src="uploads/images/LRleveldef.png" width="80%">
@@ -20,16 +24,12 @@ More on defining a level: [here](Defining-a-level)
 
 * **Programmatically controlling player characters.** To connect your AI to control Lab Recruits player characters you need to use the java library from a sister project [iv4xrDemo](https://github.com/iv4xr-project/iv4xrDemo). This library will provide an interface.
 
+* **Light intensity control** The light intensity can also be controlled from the Java-side, e.g. to create/simulate a darker play.
 
 #### Binary download
 
-| Platform | installer | ZIP-file |
-| ------ | ------ | ------ |
-| Windows 64-bit | [LabRecruits_x64_1.0_setup.exe](uploads/game/LabRecruits_x64_1.0_setup.exe) | [LabRecruits_x64_1.0.zip](uploads/game/LabRecruits_x64_1.0.zip) |
-| Windows 32-bit | [LabRecruits_x86_1.0_setup.exe](uploads/game/LabRecruits_x86_1.0_setup.exe) | [LabRecruits_x86_1.0.zip](uploads/game/LabRecruits_x86_1.0.zip) |
-| MacOS | | [LabRecruits_OSX_1.0.zip](uploads/game/LabRecruits_OSX_1.0.zip) |
-
+We disable these for now. Build it from Unity :)
 
 #### Contributors
 
-Adam Smits, August van Casteren, Bram Smit, Frank Hoogmoed, Jacco van Mourik, Jesse van de Berg, Maurin Voshol, Menno Klunder, Stijn Hinlopen, Tom Tanis, Quinto Veldhuyzen, Sophie Meester.
+Original: Adam Smits, August van Casteren, Bram Smit, Frank Hoogmoed, Jacco van Mourik, Jesse van de Berg, Maurin Voshol, Menno Klunder, Stijn Hinlopen, Tom Tanis, Quinto Veldhuyzen, Sophie Meester. Later: Naraenda Prasetya, Wishnu Prasetya.

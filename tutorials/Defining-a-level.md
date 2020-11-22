@@ -57,23 +57,27 @@ A grid cell can contain multiple objects, each with multiple optional parameters
 | Floor  | f         |
 | Ramp   | r         |
 
-#### Interactive/dynamic placeables
-| Placeable | Symbol       |
-| :---         | :---      |
-|Character     | a         |
-| Door         | d         |
-| Button       | b         |
-| Colorbutton  | cb        |
-| Colorscreen  | cs        |
-| NPC          | npc       |
-| NPC waypoint | ng        |
+Use ramps with direction. E.g. r>e will place a stair-case structure facing east, with 45-degree climb. See the examples in HZRDDirect.csv.
 
-#### Decoration placeables
+#### Placeables with behavior
+| Placeable | Symbol       | Description    |
+| :---         | :---      | :---           |
+|Character     | a         | controllable in-game character |
+| Door         | d         | can open or close |
+| Button       | b         | can be toggled, can be connected to zero or more doors |
+| Colorbutton  | cb        | can be toggled, can be connected to zero or more colorscreens |
+| Colorscreen  | cs        | its color can be changed |
+| NPC          | npc       | by game controlled agent (currently it cant do anything but stand still; todo) |
+| NPC waypoint | ng        | npc can be made to auto-travel through a set of waypoints |
+| Goal-flag    | g         | can be used to represent an objective for players; give many points |
+| Fire          | dhf      | fire hurts characters |
+
+#### Decoration placeables (have no behavior)
+
 | Placeable | Symbol                        |
 | :---                          |    :---   |
 | Bookcase                      | bc        |
 | Table                         | t         |
-| Furniture                     | p         |
 | Desk                          | p2        |
 | Desk Chair                    | c         |
 | Ceiling (with lamp)           | cl        |
