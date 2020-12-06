@@ -10,21 +10,41 @@
 
 You can create a level like the one shown in the screenshots above. Currently you can place buttons/switches and doors. Doors block access, and buttons can open (or close) them. They can be in many-to-many relation to build a pretty challenging level.
 
-Player character(s) have health (100 points). A level may contain hazards (currently only fire). A player character can choose to pass fire, but this will hurt it.
+### Gameplay
+
+After the game is launched, you can load a level-file. This will load a level to play.
+
+Player character(s) have health (100 points). A level may contain hazards (fire). You can walk through fire, but this will hurt your character.
 
 Visiting a button for the first time is awarded some small point. Turning a button on for the first time is also awarded. A level may have goal flags, which can be seen as objectives for the player. "Touching" these objectives award a lots of points.
 
-* A level can be defined with a CSV file which can be loaded into the game. An example is shown below.
+### Game control (as a human player)
+
+* Direction: use wasd keys.
+* 'e' key: interact with a game-object (currently button).
+* 'r' key: toggles between the 3rd person view (default) and the 1st person view.
+* Camera control:
+   * In 1st person view: use the mouse to move around your viewing camera (the angle of your view towards the game).
+   * In 3rd person view: move the mouse while holding its right button to move around your viewing camera.
+   * Zooming: use the mouse's scroll wheel to bring the camera closer or move it away (zooming in/out).
+* Switching between characters. A level can create multiple characters that the player can control. When played by human, the game does not support multi-playing (multiple humans playing the same level). Instead, the single player can control all the characters, but one at a time.
+Available characters are shown in the top-right of the playing window. Click one of them to switch focus to the corresponding character (from this point on you would control this character, until you switch to another).   
+
+
+### Creating a level
+
+A level can be defined with a CSV file which can be loaded into the game. An example is shown below.
 
   <img src="uploads/images/LRleveldef.png" width="80%">
 
 More on defining a level: [here](Defining-a-level)
 
-* You can play/explore a level manually. Control: use wasd for movement, and mouse to move around our camera (the angle of your view towards the game). Use the mouse's scroll wheel to bring the camera closer or move it away (zooming in/out). The default view is 3rd person. Use the 'r' key to toggle to the 1st person view. To interact with a button, use 'e'. You have to be close enough to interact.
 
-* **Programmatically controlling player characters.** To connect your AI to control Lab Recruits player characters you need to use the java library from a sister project [iv4xrDemo](https://github.com/iv4xr-project/iv4xrDemo). This library will provide an interface.
+### Programmatically controlling player characters
 
-* **Light intensity control** The light intensity can also be controlled from the Java-side, e.g. to create/simulate a darker play.
+To connect your AI to control Lab Recruits player characters you need to use the java library from a sister project [iv4xrDemo](https://github.com/iv4xr-project/iv4xrDemo). This library will provide an interface.
+
+**Light intensity control** The light intensity can also be controlled from the Java-side, e.g. to create/simulate a darker play.
 
 #### Binary download
 
