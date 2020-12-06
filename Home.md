@@ -6,9 +6,9 @@
 
 <img src="uploads/images/LRSS1.png">
 
-<img src="uploads/images/LRSS2.png">
+<img src="uploads/images/LRSS3.png">
 
-* You can create a level like the one shown in the screenshot above. Currently you can place buttons/switches and doors. Doors block access, and buttons can open (or close) them. They can be in many-to-many relation to build a pretty challenging level.
+You can create a level like the one shown in the screenshots above. Currently you can place buttons/switches and doors. Doors block access, and buttons can open (or close) them. They can be in many-to-many relation to build a pretty challenging level.
 
 Player character(s) have health (100 points). A level may contain hazards (currently only fire). A player character can choose to pass fire, but this will hurt it.
 
@@ -28,7 +28,7 @@ More on defining a level: [here](Defining-a-level)
 
 #### Binary download
 
-We disable these for now. Build it from Unity :)
+No longer provided. Build it from Unity :)
 
 #### Contributors
 
