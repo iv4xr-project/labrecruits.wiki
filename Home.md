@@ -42,7 +42,9 @@ More on defining a level: [here](Defining-a-level)
 
 ### Programmatically controlling player characters
 
-To connect your AI to control Lab Recruits player characters you need to use the java library from a sister project [iv4xrDemo](https://github.com/iv4xr-project/iv4xrDemo). This library will provide an interface.
+There is a set of Java classes that will allow you to programmatically control player characters, hence allowing you to test your AI through this interface. Currently this interface is still located in a sister project; I will separate it for modularity. TODO :)
+
+For now, to connect your AI to control Lab Recruits player characters you need to use the java library from a sister project [iv4xrDemo](https://github.com/iv4xr-project/iv4xrDemo). This library will provide an interface.
 
 **Light intensity control** The light intensity can also be controlled from the Java-side, e.g. to create/simulate a darker play.
 
