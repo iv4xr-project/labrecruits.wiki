@@ -2,7 +2,9 @@
 
 <img src="uploads/images/logo.png" width="80">
 
-**Lab Recruits** is a 3D computer game intended for testing AI. It is work in progress as we work on adding more game features. Currently it does not have an explicit game purpose, although it is usable. With available features now, it is possible to define mazes with moving parts (doors) and the goal of the game could be to reach a certain end-room. A distinctive feature of Lab Recruits is an ASCII-based level definition that allows AI researchers to define their own AI challenge.
+**Lab Recruits** is a 3D computer game intended for testing AI. It is work in progress as we work on adding more game features. The play goal can be to simply explore a given game level, or to collect as many points as possible. Since version 2.2 it is possible to have a goal-flag with id "Finish". Touching this flag will mark the game as finished/gameover. The player(s) cannot see objects' ids though, so he/she will have to try to find out which flags are the finish-flag.
+
+A distinctive feature of Lab Recruits is an ASCII-based level definition that allows AI researchers to define their own AI challenge.
 
 <img src="uploads/images/LRSS1.png">
 
@@ -14,9 +16,9 @@ You can create a level like the one shown in the screenshots above. Currently yo
 
 After the game is launched, you can load a level-file. This will load a level to play.
 
-Player character(s) have health (100 points). A level may contain hazards (fire). You can walk through fire, but this will hurt your character.
+Player character(s) have health (100 points). A level may contain hazards (fire). You can walk through fire, but this will hurt your character. Since version 2.2 a level may also have infected humans. If a player gets too close to an infectee, it will go after the player. Fortunately, these infected humans are not very fast, but if they touch you it will hurt. There is no gun or chainsaw to destroy them (violence is not our way!). Fortunately, the infectee will pause after it touches you (perhaps your touch soothes its pain?); ... run before it starts following you again.
 
-Visiting a button for the first time is awarded some small point. Turning a button on for the first time is also awarded. A level may have goal flags, which can be seen as objectives for the player. "Touching" these objectives award a lots of points.
+Visiting a button for the first time is awarded some small point. Turning a button on for the first time is also awarded. A level may have goal flags. "Touching" these such a flag heals the player (and awards a lots of points). Since version 2.2 one flag can be given id "Finish". Touching this flag marks the game as finished (gameover). It also gives lots of points. Importantly, this will also pacify all infected humans in the level. You can still play the game after it is marked as gameover if you want. 
 
 ### Game control (as a human player)
 
