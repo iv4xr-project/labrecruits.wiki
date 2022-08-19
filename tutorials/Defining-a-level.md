@@ -43,7 +43,7 @@ Furthermore, NPC walk patterns are also be specified in the interaction table:
 [npc2],[g4],[g3], ...
 ```
 
-Here, npcN refers to an object with a npc tag, and gN the waypoints of the walk pattern.
+Here, npcN refers to the id of an object with an npc tag, and gN the id of waypoints of the walk pattern.
 
 ### Floors
 
@@ -62,7 +62,7 @@ Use ramps with direction. E.g. r>e will place a stair-case structure facing east
 #### Placeables with behavior
 | Placeable | Symbol       | Description    |
 | :---         | :---      | :---           |
-|Character     | a         | controllable in-game character |
+|Character     | a         | controllable in-game character (a player) |
 | Door         | d         | can open or close |
 | Button       | b         | can be toggled, can be connected to zero or more doors |
 | Colorbutton  | cb        | can be toggled, can be connected to zero or more colorscreens |
@@ -71,6 +71,13 @@ Use ramps with direction. E.g. r>e will place a stair-case structure facing east
 | NPC waypoint | ng        | npc can be made to auto-travel through a set of waypoints |
 | Goal-flag    | g         | can be used to represent an objective for players; give many points |
 | Fire          | dhf      | fire hurts characters |
+
+Since version 2.2 we also have "monsters" that can hurt the players. Also, since version 2.2, touching a goal-flag with the id "Finish" will mark the game as finished/gameover.
+
+| Placeable | Symbol       | Description    |
+| :---         | :---      | :---           |
+| Monster  | m         | an infected lab-subject |
+
 
 #### Decoration placeables (have no behavior)
 
