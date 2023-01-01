@@ -97,7 +97,7 @@ An object definition should be immediately followed by the following parameters:
 | :---      |    :---      | :---         |
 |  ^        | Alphanumeric | ID, must be unique* |
 |  >        | {n,e,s,w}    | Rotation in four directions     |
-|  #        |    rgb(a)    | Hexadecimal color, optional transparency value |
+|  #  (for color-button/cb only)      |   color-code    | Hexadecimal color-code e.g. 00ff00 for green, optional transparency value |
 
 *IDs cannot have the same name as an placeable object, i.e. "w", "f", "cb", etc.
 
