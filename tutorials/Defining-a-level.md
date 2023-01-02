@@ -22,7 +22,9 @@ Floor n
 ```
 
 #### Interaction table
-The first sheet should specifiy the interaction table. The interaction table specifies for each sensor, which actuators are activated when it is pressed. A new line first specifies the sensor, followed by any number of actuators:
+The first sheet should specify the interaction table. The interaction table specifies for each sensor, which actuators are activated when it is pressed. In the game, buttons (either plain or collored) are "sensors". Doors are actuators. So, a button can be interacted to open/close doors connected to it. A Color-button can also be connected to a Color-screen, which will turn the screen to the same color when the button is interacted.
+
+A new line first specifies the sensor, followed by any number of actuators:
 
 ```
 [sensor1],[actuator1],[actuator2], ...
@@ -36,7 +38,7 @@ button0,door0,door1,door2
 button1,door1
 ```
 
-Furthermore, NPC walk patterns are also be specified in the interaction table:
+Furthermore, you can also have "NPCs" in a level. An NPC can be made to auto-walk through the level. The route can be specified in the interaction table:
 
 ```
 [npc1],[g1],[g2], ...
@@ -67,7 +69,7 @@ Use ramps with direction. E.g. r>e will place a stair-case structure facing east
 | Button       | b         | can be toggled, can be connected to zero or more doors |
 | Colorbutton  | cb        | can be toggled, can be connected to zero or more colorscreens |
 | Colorscreen  | cs        | its color can be changed |
-| NPC          | npc       | by game controlled agent (currently it cant do anything but stand still; todo) |
+| NPC          | npc       | by game controlled agent (currently it cant do anything but stand still or auto-walk; todo) |
 | NPC waypoint | ng        | npc can be made to auto-travel through a set of waypoints |
 | Goal-flag    | g         | can be used to represent an objective for players; give many points |
 | Fire          | dhf      | fire hurts characters |
